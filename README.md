@@ -15,6 +15,7 @@ Natural Language Processing, Data Analytics, and Artificial Intelligence.
 **Languages & Data**
 - Python
 - SQL
+- Java
 - R
 
 **Data & Analytics**
